@@ -1,0 +1,1 @@
+This app stores backups only in the user’s own Google Drive and shares data with no one.
